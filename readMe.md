@@ -1,1 +1,3 @@
-Read Me file
+# Week1
+
+A repository for Week 1 work.
